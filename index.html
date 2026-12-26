@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-bg="sky">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cinnamon-flora</title>
+<meta name="description" content="cinnamon-flora 的个人小池塘">
+<link rel="icon" type="image/png" href="assets/flower-pink.png">
+<script>
+(function () {
+  try {
+    var b = localStorage.getItem('cf-bg');
+    if (b === 'sky' || b === 'cream') document.documentElement.setAttribute('data-bg', b);
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top">
+    <img class="brand-flower" src="assets/frog-face.png" alt="" aria-hidden="true">
+    <span>cinnamon-flora</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#about">关于</a>
+    <a href="#repos">仓库</a>
+    <a href="#links">链接</a>
+  </nav>
+  <button class="bg-icon-btn" id="bg-toggle" type="button" title="切换草地" aria-label="切换草地">
+    <img id="bg-toggle-icon" src="assets/clover4.png" alt="" aria-hidden="true">
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="deco" aria-hidden="true">
+      <img class="deco-item d-flower-pink" src="assets/flower-pink.png" data-sky-src="assets/jelly-blue.png" data-cream-src="assets/flower-pink.png" alt="">
+      <img class="deco-item d-flower-yellow" src="assets/flower-yellow.png" data-sky-src="assets/fish-yellow.png" data-cream-src="assets/flower-yellow.png" alt="">
+      <img class="deco-item d-flower-white" src="assets/clover2.png" data-sky-src="assets/star.png" data-cream-src="assets/clover2.png" alt="">
+      <img class="deco-item d-jelly" src="assets/jelly-blue.png" data-sky-src="assets/jelly-blue.png" data-cream-src="assets/flower-purple.png" alt="">
+      <img class="deco-item d-heart" src="assets/heart.png" alt="">
+      <img class="deco-item d-clover" src="assets/clover2.png" data-sky-src="assets/fish-clown1.png" data-cream-src="assets/clover2.png" alt="">
+      <img class="deco-item cx-1" src="assets/fish-clown2.png" data-sky-src="assets/fish-clown2.png" data-cream-src="assets/clover4.png" alt="">
+      <img class="deco-item cx-2" src="assets/star.png" data-sky-src="assets/star.png" data-cream-src="assets/clover.png" alt="">
+      <img class="deco-item cx-3" src="assets/fish-yellow.png" data-sky-src="assets/fish-yellow.png" data-cream-src="assets/clover.png" alt="">
+      <img class="deco-item cx-4" src="assets/fish-clown1.png" data-sky-src="assets/fish-clown1.png" data-cream-src="assets/clover4.png" alt="">
+    </div>
+
+    <div class="hero-banner">
+      <img class="deco-item d-bird" src="assets/bird.png" alt="" aria-hidden="true">
+      <img class="banner-title" src="assets/pickles-title.png" alt="pickles the frog">
+    </div>
+
+    <div class="hero-text">
+      <p class="hero-hello">你好，我是</p>
+      <h1 class="hero-name">cinnamon-flora</h1>
+      <p class="hero-sub">欢迎来到我的小池塘。点一下青蛙，跟它打个招呼吧。</p>
+      <div class="hero-actions">
+        <a class="btn btn-main" href="https://github.com/cinnamon-flora" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-ghost" href="#repos">看看我的仓库</a>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="bubble" id="hero-bubble" role="status" aria-live="polite">呱！</div>
+      <button class="frog-btn" id="hero-frog" type="button" aria-label="点一下青蛙">
+        <img class="frog" src="assets/frog-wave.png" alt="">
+      </button>
+      <p class="stage-hint">点我呱</p>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="deco" aria-hidden="true">
+      <img class="deco-item a-flower-p" src="assets/flower-purple.png" data-sky-src="assets/fish-clown1.png" data-cream-src="assets/flower-purple.png" alt="">
+      <img class="deco-item a-jelly" src="assets/jelly-blue.png" data-sky-src="assets/jelly-blue.png" data-cream-src="assets/flower-pink.png" alt="">
+      <img class="deco-item a-flower-b" src="assets/flower-blue.png" data-sky-src="assets/fish-yellow.png" data-cream-src="assets/clover4.png" alt="">
+      <img class="deco-item a-star" src="assets/star.png" data-sky-src="assets/star.png" data-cream-src="assets/flower-yellow.png" alt="">
+      <img class="deco-item cx-5" src="assets/fish-yellow.png" data-sky-src="assets/fish-yellow.png" data-cream-src="assets/clover2.png" alt="">
+      <img class="deco-item cx-6" src="assets/fish-clown2.png" data-sky-src="assets/fish-clown2.png" data-cream-src="assets/clover.png" alt="">
+    </div>
+    <h2 class="section-title">关于我</h2>
+    <div class="about-wrap">
+      <div class="about-card">
+        <p>喜欢收集的感觉，泡菜蛙爱好者</p>
+      </div>
+      <div class="about-side" aria-hidden="true">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/otsukaresama-still.png">
+          <img class="about-frog" src="assets/otsukaresama.apng" width="440" height="339" alt="">
+        </picture>
+        <img class="about-flower" src="assets/jelly-blue.png" data-sky-src="assets/jelly-blue.png" data-cream-src="assets/clover4.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="repos">
+    <div class="deco" aria-hidden="true">
+      <img class="deco-item r-fish" src="assets/fish-yellow.png" data-sky-src="assets/fish-yellow.png" data-cream-src="assets/clover2.png" alt="">
+      <img class="deco-item r-fish2" src="assets/fish-clown1.png" data-sky-src="assets/fish-clown1.png" data-cream-src="assets/flower-blue.png" alt="">
+      <img class="deco-item r-heart" src="assets/heart.png" alt="">
+      <img class="deco-item r-leaf" src="assets/fish-clown2.png" data-sky-src="assets/fish-clown2.png" data-cream-src="assets/clover2.png" alt="">
+      <img class="deco-item cx-7" src="assets/jelly-blue.png" data-sky-src="assets/jelly-blue.png" data-cream-src="assets/clover.png" alt="">
+      <img class="deco-item cx-8" src="assets/star.png" data-sky-src="assets/star.png" data-cream-src="assets/clover4.png" alt="">
+    </div>
+    <h2 class="section-title">仓库与项目</h2>
+    <p class="section-note">自动同步 GitHub 公开仓库（非 Fork 优先），新建仓库会自动出现在这里。</p>
+    <div class="repo-grid" id="repo-grid"></div>
+    <a class="text-link" href="https://github.com/cinnamon-flora?tab=repositories" target="_blank" rel="noopener noreferrer">全部仓库 →</a>
+  </section>
+
+  <section class="section" id="links">
+    <div class="deco" aria-hidden="true">
+      <img class="deco-item l-flower1" src="assets/fish-yellow.png" data-sky-src="assets/fish-yellow.png" data-cream-src="assets/flower-yellow.png" alt="">
+      <img class="deco-item l-flower2" src="assets/jelly-blue.png" data-sky-src="assets/jelly-blue.png" data-cream-src="assets/flower-pink.png" alt="">
+      <img class="deco-item l-flower3" src="assets/star.png" data-sky-src="assets/star.png" data-cream-src="assets/clover2.png" alt="">
+      <img class="deco-item cx-9" src="assets/fish-clown1.png" data-sky-src="assets/fish-clown1.png" data-cream-src="assets/clover4.png" alt="">
+    </div>
+    <h2 class="section-title">找到我</h2>
+    <div class="link-row">
+      <a class="link-chip" href="https://github.com/cinnamon-flora" target="_blank" rel="noopener noreferrer">GitHub @cinnamon-flora ↗</a>
+      <a class="link-chip" href="https://github.com/cinnamon-flora/cinnamon-flora.github.io" target="_blank" rel="noopener noreferrer">本站源码 ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-copy">© <span id="year"></span> cinnamon-flora</p>
+  <div class="footer-scene">
+    <div class="deco" aria-hidden="true">
+      <img class="ff-flower ff-blue" src="assets/fish-yellow.png" data-sky-src="assets/fish-yellow.png" data-cream-src="assets/clover2.png" alt="">
+      <img class="ff-flower ff-yellow" src="assets/fish-clown1.png" data-sky-src="assets/fish-clown1.png" data-cream-src="assets/flower-yellow.png" alt="">
+      <img class="ff-flower ff-pink" src="assets/jelly-blue.png" data-sky-src="assets/jelly-blue.png" data-cream-src="assets/flower-pink.png" alt="">
+      <img class="ff-flower ff-white" src="assets/star.png" data-sky-src="assets/star.png" data-cream-src="assets/clover4.png" alt="">
+    </div>
+    <img class="footer-frog" src="assets/frog-hero.png" alt="">
+  </div>
+</footer>
+
+<!-- 右下角散步的小青蛙 -->
+<div class="pet" id="pet">
+  <div class="pet-bubble" id="pet-bubble" role="status" aria-live="polite"></div>
+  <button class="pet-body" id="pet-body" type="button" aria-label="点一下小青蛙">
+    <img src="assets/frog-sit.png" alt="">
+  </button>
+  <button class="pet-toggle" id="pet-toggle" type="button" aria-expanded="true" title="收起">收起</button>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
